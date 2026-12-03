@@ -8,7 +8,7 @@ header-caption: UNM Archive, Hokona I - view across lawn
 
 # Fill these in later, once your research is under way.
 card-description: Before New Mexico achieved statehood, the University of New Mexico needed room for students to live on campus. The buildings constructed were some of the first in the Pueblo Revival style, and set the standard for decades to come.
-start: 1906                                  # the year your story begins, shown on the map
+start: 1906                               
 
 # Leave this line as it is.
 layout: essay
