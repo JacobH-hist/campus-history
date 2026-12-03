@@ -39,8 +39,6 @@ President William G. Tight had attended three colleges before his presidency, th
   image-path="hokona-under-construction.jpg"
 %}
 
-Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
-
 ## Expansions, Renovations, and the End of Hokona I
 
 The University of New Mexico, once new students began to roll in, never truly slowed down. Because of this, more women needed somewhere to live. In 1921, Hokona Hall received its first expansion in the form of South Hall. Those with a keen eye will recognize that South hall was the initial name of what would become Marron Hall in later years, though parts of the original building still remain. In 1931, another expansion was added, making even more room for incoming students. Then, in 1941, yet another expansion was added to what would eventually be Marron hall, bringing that hall to the size it is today. However, at this point, Hokona I was in a state of disrepair. It had been thirty five years since its construction, and its age, in addition to the fact that new dorms were being constructed on campus, led to its demolition in 1952. On campus today, on the West end of Marron hall, a door inside sits over six feet above the concrete below. The windows are just over three feet wide, and line the walls at an even distance. This is what remains of Hokona I, and was the 1921 expansion. Where the original hall once stood, a parking lot now sits.
@@ -58,13 +56,13 @@ marron.3.jpg" | split: ','
 %}
 
 {% assign headers =
-"Marron Hall, 1931 expansion
-1921 Expansion with smaller windows
+"Marron Hall 1931 expansion,
+1921 Expansion with smaller windows,
 West entrance to Marron" | split: ','
 %}
 
 {% assign captions =
-"The 1931 expansion is the newest remaining part of old Hokona Hall. The 1941 expansion was on the opposite end of the hall, and was demolished with the main building. Photograph by Jacob Hobart, October 2026.
+"The 1931 expansion is the newest remaining part of old Hokona Hall. The 1941 expansion was on the opposite end of the hall, and was demolished with the main building. Photograph by Jacob Hobart, October 2026.|
 The protrusion of the exterior wall marks the beginning of the 1921 expansion, featuring smaller, more closely placed windows. Photograph by Jacob Hobart, October 2026.|
 The two doors on the West side of Marron hall seem out of place, only because the wall was constructed there after the demolition of the dormitory. Both of these doors open into long corridors, marking the two floors of the former expansion. Photograph by Jacob Hobart, October 2026." | split: '|'
 %}
