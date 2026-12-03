@@ -19,7 +19,14 @@ A fire destroyed many of the letters and records of the University of New Mexico
 
 ## President Tight and UNM's Development
 
-President William G. Tight had attended three colleges before his presidency, though he had obtained his doctorate from the University of Chicago. When he was appointed president officially in 1901, he immediately channeled his energy into the betterment of the campus. It’s important to understand that, at the time, Albuquerque was nowhere near as developed then as it is now, and the university sat on an essentially empty mesa. Many early photos show miles and miles of nothing but high desert, save for the handful of buildings on campus, and the Sandias sitting in the distant background. Tight knew that in order to bring in more students, UNM’s campus had to be at least mildly enjoyable, and that meant that it had to be far less hot in the summers and springtime than it was. Thus, Tight brought Arbor Day to campus. The day before this holiday, boys were sent to the mountains and valleys with horses and wagons to gather trees, and yet others stayed behind to dig holes and prepare for those same trees. The day of, the community came together to follow a preplanned layout of those trees around UNM. This effort continued for years after, and led to UNM being accredited as an arboretum in 1994. 
+President William G. Tight had attended three colleges before his presidency, though he had obtained his doctorate from the University of Chicago. When he was appointed president officially in 1901, he immediately channeled his energy into the betterment of the campus. It’s important to understand that, at the time, Albuquerque was nowhere near as developed then as it is now, and the university sat on an essentially empty mesa. Many early photos show miles and miles of nothing but high desert, save for the handful of buildings on campus, and the Sandias sitting in the distant background. Tight knew that in order to bring in more students, UNM’s campus had to be at least mildly enjoyable, and that meant that it had to be far less hot in the summers and springtime than it was. Thus, Tight brought Arbor Day to campus. The day before this holiday, boys were sent to the mountains and valleys with horses and wagons to gather trees, and yet others stayed behind to dig holes and prepare for those same trees. The day of, the community came together to follow a preplanned layout of those trees around UNM. This effort continued for years after, and led to UNM being accredited as an arboretum in 1994.
++1
+{% include typography/aside.html
+  class="center"
+  text="...He slackened his geological activity, and intensified his interest in the University, throwing his supreme effort into its development."
+%}
+- C.E. Hodgin, about Tight's appointment to President amidst his geological career.
++1
 	This practice worked, and in the coming years, the University of New Mexico grew in student numbers. This influx warranted more living spaces near campus, or on it, of which UNM had none. Tight knew this, but at the same time, wanted the University to have its own style that would be recognizable. To find inspiration, he visited several native New Mexican towns and pueblos, taking pictures and sketches, finding the correct detail in the walls, roofs, and windows of the buildings. Working with Albuquerque architect and designer Edward Cristy, the two first built the Pi Kappa Alpha fraternity house, followed by the original Hokona Hall, also referred to as the Butterfly-Maiden hall. The hall was built as a dormitory for exclusively women, and contained a small dining area. Hokona’s sister hall, or perhaps brother hall, Quataka hall, was also built in the same 1905 - 1906 time frame, and housed men. Over the door of each hall, Tight himself painted a butterfly and an eagle, respectively.
 
 
@@ -30,8 +37,8 @@ President William G. Tight had attended three colleges before his presidency, th
 {% include images/figure.html
   class="img-center"
   width="100%"
-  caption="Replace this caption. Say why the image matters, not just what it shows, then cite where you found it: [Center for Southwest Research](https://econtent.unm.edu/), collection and box number."
-  image-path="sample-archive-photo.jpg"
+  caption="Hokona Hall, nearing completion, in 1906 Center for Southwest research, Architecture and Facility Planning, Oversize Drawer 16."
+  image-path="hokona-under-construction.jpg"
 %}
 
 Every image needs a caption, including this one. A caption should explain what the reader should notice and where the image came from. Captions accept Markdown, so use `[source](https://example.com/)` to link to a digital collection whenever the image has an online home.
@@ -47,21 +54,21 @@ The University of New Mexico, once new students began to roll in, never truly sl
      the collection name and box number instead of linking. -->
 
 {% assign images =
-"sample-archive-photo.jpg,
-sample-second-photo.jpg,
-sample-primary-source.jpg" | split: ','
+"marron.1.jpg,
+marron.2.jpg,
+marron.3.jpg" | split: ','
 %}
 
 {% assign headers =
-"Replace with a short slide title,
-Replace with a short slide title,
-Replace with a short slide title" | split: ','
+"Marron Hall, 1931 expansion
+1921 Expansion with smaller windows
+West entrance to Marron" | split: ','
 %}
 
 {% assign captions =
-"Replace this caption. Explain what this slide shows and why it matters. Center for Southwest Research, collection name, box number.|
-Replace this caption. Every slide needs one. Center for Southwest Research, collection name, box number.|
-Replace this caption. Plain text only in carousels, so spell out the source instead of linking. Center for Southwest Research, collection name, box number." | split: '|'
+"The 1931 expansion is the newest remaining part of old Hokona Hall. The 1941 expansion was on the opposite end of the hall, and was demolished with the main building. Photograph by Jacob Hobart, October 2026.
+The protrusion of the exterior wall marks the beginning of the 1921 expansion, featuring smaller, more closely placed windows. Photograph by Jacob Hobart, October 2026.|
+The two doors on the West side of Marron hall seem out of place, only because the wall was constructed there after the demolition of the dormitory. Both of these doors open into long corridors, marking the two floors of the former expansion. Photograph by Jacob Hobart, October 2026." | split: '|'
 %}
 
 {% include images/carousel.html
@@ -69,8 +76,6 @@ Replace this caption. Plain text only in carousels, so spell out the source inst
   headers=headers
   captions=captions
 %}
-
-Delete the carousel if you do not have a set of images that works this way. Three related photographs, a series of floor plans, or a run of newspaper clippings are all good candidates. Two images that need to be compared directly are usually better as a pair than as a carousel.
 
 ## Life in Hokona Hall
 
@@ -84,11 +89,9 @@ Hokona Hall was one of the first two dormitories to be built at UNM, and as a re
 {% include images/figure.html
   class="img-center"
   width="55%"
-  caption="Replace this caption. Tell readers what to notice in the document and why it changes how they should understand your topic. Cite the collection, box, and folder."
-  image-path="sample-primary-source.jpg"
+  caption="A pole vaulter, mid-jump, in the open space behind Hokona Hall, circa 1923. Center for Southwest Research, Architecture and Facility Planning, Oversize Drawer 16."
+  image-path="plvaulter-back-hokona.jpg"
 %}
-
-Explain what the document says, what it does not say, and how it fits the story. A source you actually read and explain is worth more than three you only mention.
 
 ## Legal Trouble, a Fire, and an Early Death
 
@@ -101,9 +104,9 @@ The sources that contain the most information about Hokona Hall revolve around i
 Both the original Hokona Hall, and the records of its creator, are gone. Little evidence of either remains. What does remain, however, is the stylistic change that defines the very appearance of the University of New Mexico. That style is known broadly as Pueblo Revival, but the University is unique in that it finds its oldest inspiration in the oldest towns in New Mexico. Tight's reference pictures, that inspired the original two dormitories, set the standard for what a UNM building should look like. 
 
 {% capture bibliography %}
-- Replace this with your first source. Include enough detail that someone else could find it: collection name, box, and folder for archival material.
-- Replace this with your second source.
-- Replace this with your third source.
+- The University of New Mexico Traditions: The First Hundred Years. Available at resource desk in the Center for Southwest Research.
+- Dr. Tight - The President and Man, by C.E. Hodgin. UNM Digital Repository. [source](https://digitalrepository.unm.edu/cgi/viewcontent.cgi?article=1056&context=nmq)
+- William George Tight - Biography, by William E Davis. UNM Digital Repository. [source](https://digitalrepository.unm.edu/president_bios/12/)
 {% endcapture %}
 
 {% include typography/bibliography.html
