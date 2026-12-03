@@ -23,10 +23,8 @@ President William G. Tight had attended three colleges before his presidency, th
 +1
 {% include typography/aside.html
   class="center"
-  text="...He slackened his geological activity, and intensified his interest in the University, throwing his supreme effort into its development."
+  text="'...He slackened his geological activity, and intensified his interest in the University, throwing his supreme effort into its development.' - C.E. Hodgin, on Tight's appointment to President amidst his geological career"
 %}
-- C.E. Hodgin, about Tight's appointment to President amidst his geological career.
-+1
 	This practice worked, and in the coming years, the University of New Mexico grew in student numbers. This influx warranted more living spaces near campus, or on it, of which UNM had none. Tight knew this, but at the same time, wanted the University to have its own style that would be recognizable. To find inspiration, he visited several native New Mexican towns and pueblos, taking pictures and sketches, finding the correct detail in the walls, roofs, and windows of the buildings. Working with Albuquerque architect and designer Edward Cristy, the two first built the Pi Kappa Alpha fraternity house, followed by the original Hokona Hall, also referred to as the Butterfly-Maiden hall. The hall was built as a dormitory for exclusively women, and contained a small dining area. Hokona’s sister hall, or perhaps brother hall, Quataka hall, was also built in the same 1905 - 1906 time frame, and housed men. Over the door of each hall, Tight himself painted a butterfly and an eagle, respectively.
 
 
